@@ -1,0 +1,131 @@
+/* Demo Pages Common Styles */
+
+/* Demo Header */
+.demo-header {
+    background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+    color: white;
+    padding: 100px 0 60px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.demo-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.demo-header .lead {
+    font-size: 1.25rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Code Examples */
+.code-example {
+    background-color: #282c34;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.code-example pre {
+    margin: 0;
+    padding: 15px;
+    overflow-x: auto;
+}
+
+.code-example code {
+    color: #abb2bf;
+    font-family: 'Fira Code', monospace;
+    font-size: 14px;
+}
+
+/* Demo Containers */
+.demo-container {
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Section Styling */
+.demo-section {
+    margin-bottom: 60px;
+    padding: 30px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.demo-section h2 {
+    color: #4b6cb7;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.demo-section h3 {
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Interactive Elements */
+.interactive-demo {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Controls */
+.demo-controls {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+}
+
+/* Result Display */
+.result-display {
+    min-height: 100px;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .demo-header {
+        padding: 80px 0 40px;
+    }
+    
+    .demo-header h1 {
+        font-size: 2.5rem;
+    }
+    
+    .demo-section {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .demo-header h1 {
+        font-size: 2rem;
+    }
+    
+    .demo-header .lead {
+        font-size: 1rem;
+    }
+    
+    .code-example code {
+        font-size: 12px;
+    }
+}
